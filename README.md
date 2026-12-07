@@ -1,1 +1,1 @@
-# Problema-3-inventario---python
+# Problema-3-inventario---python Juan Andres Garcia Lopez
